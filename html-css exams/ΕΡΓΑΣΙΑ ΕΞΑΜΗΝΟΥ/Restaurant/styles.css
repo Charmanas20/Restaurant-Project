@@ -1,0 +1,114 @@
+
+
+body{
+    margin: 0px;
+}
+
+.link a{
+    text-decoration: none;
+}
+
+main{
+    margin-left:  20px;
+    margin-right: 20px;
+}
+
+h1{
+    text-align: center;
+    color: red;
+}
+
+h2{
+
+    text-align: center;
+    margin: 0px;
+}
+
+.navbar ul{
+    list-style-type: none;
+    background-color: transparent;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+
+.navbar :hover{
+    background-color: rgba(255, 0, 0, 0.664)
+}
+
+.navbar li{
+    float: left;
+}
+
+.footer {
+    position: fixed;
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   background-color: red;
+   color: white;
+   text-align: center;;
+} 
+
+.img1 img{
+    height: 380px;
+    width:  500px;
+    display: block ;
+    margin: auto;
+}
+
+.lamb img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 450px
+}
+
+.steak img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 450px
+}
+
+.chiken img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 450px
+    
+}
+
+.background-image{
+    background-image: url('logo.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+
+.gallery-container .thumbnail img{
+    width: 200px;
+    height: 150px;
+}
+.gallery-container{
+    height: 100vh;
+    width: 800px;
+    margin: 20px auto;
+}
+
+.gallery-container .thumbnail{
+    max-height: 180px;
+    max-width: 250px;
+    display: inline-block;
+    border: none;
+}
